@@ -1,6 +1,6 @@
 ### Hi, I'm Arpit 👋
 
-Full-stack developer building AI-integrated web applications — from social media analytics platforms to document automation tools.
+Full-stack developer building AI-integrated web applications - from social media analytics platforms to document automation tools.
 
 I completed my B.Tech in Information Technology at SGSITS, Indore, and I'm open to freelance projects and collaborations where I can build real, usable products.
 
